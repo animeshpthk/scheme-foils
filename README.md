@@ -1,5 +1,8 @@
 # Scheme Foils: A Diagnostic Challenge Set for Fallacy Detection
 
+[![arXiv](https://img.shields.io/badge/arXiv-2609.18644-b31b1b.svg)](https://arxiv.org/abs/2609.18644)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 Data release accompanying *Fallacy Benchmarks Measure Scheme Recognition, Not Fallacy
 Detection* (Singh, Pathak & Singh, 2026).
 
@@ -166,7 +169,7 @@ Source fallacies are drawn from two public benchmarks:
 
 The `generated` column is original content produced for this work and is released under the
 **Creative Commons Attribution 4.0 International License (CC BY 4.0)**. Full license text at
-`LICENSES/CC-BY-4.0.txt`; see https://creativecommons.org/licenses/by/4.0/.
+[`LICENSE`](LICENSE) (also `LICENSES/CC-BY-4.0.txt`); see https://creativecommons.org/licenses/by/4.0/.
 
 **CoCoLoFa source text is not redistributed here.** Because the CoCoLoFa release carries no
 license, the two CoCoLoFa files omit the `source` column. The `id` field in these files is an
@@ -185,7 +188,21 @@ Please cite both source datasets alongside this release.
 ## Citation
 
 ```
-[arXiv citation to be added on posting.]
+Singh, N., Pathak, A., & Singh, A. (2026). Fallacy Benchmarks Measure Scheme
+Recognition, Not Fallacy Detection. arXiv:2609.18644.
+https://arxiv.org/abs/2609.18644
+```
+
+```bibtex
+@misc{singh2026fallacy,
+  title         = {Fallacy Benchmarks Measure Scheme Recognition, Not Fallacy Detection},
+  author        = {Singh, Navyansh and Pathak, Animesh and Singh, Aarav},
+  year          = {2026},
+  eprint        = {2609.18644},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2609.18644}
+}
 ```
 
 Please also cite the source corpora:
